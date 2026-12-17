@@ -5,6 +5,7 @@ A marketplace of Claude Code plugins, named `jeredleisey`.
 ## Plugins
 
 - [`cadre`](cadre/README.md): run a team of agents on a software repo. An orchestrator shapes the work, gives tickets to helpers in role cards, and verifies what they return.
+- [`teams-card-design`](teams-card-design/README.md): design, lint, preview, critique and post Adaptive Cards for Microsoft Teams chats.
 
 ## Docs
 
@@ -15,6 +16,7 @@ Read the docs at <https://cadre.jeredleisey.com/>, or in [`cadre/docs/`](cadre/d
 ```
 /plugin marketplace add https://github.com/jeredleisey/skills.git
 /plugin install cadre@jeredleisey
+/plugin install teams-card-design@jeredleisey
 ```
 
 ## Checks

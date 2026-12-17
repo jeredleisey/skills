@@ -8,6 +8,12 @@
       "source": "./cadre",
       "description": "Run a team of agents on a software repo: an orchestrator, role cards, and rules for one-way steps.",
       "category": "productivity"
+    },
+    {
+      "name": "teams-card-design",
+      "source": "./teams-card-design",
+      "description": "Design, lint, preview, critique and post Adaptive Cards for Microsoft Teams chats.",
+      "category": "productivity"
     }
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "name": "teams-card-design",
+  "version": "0.1.0",
+  "description": "Design, lint, preview, critique and post Adaptive Cards for Microsoft Teams chats, with a quiet brand layer from a local config file.",
+  "author": { "name": "Jered Leisey" },
+  "repository": "https://github.com/jeredleisey/skills"
+}
